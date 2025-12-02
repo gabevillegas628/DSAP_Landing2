@@ -1,32 +1,27 @@
 {
-  "title": "DNA Sequence Analysis Platform",
-  "subtitle": "Select an instance to access the platform",
+  "title": "WSSP DNA Sequence Analysis Platform (DSAP)",
+  "subtitle": "You must select a program to continue",
   "footer": "Rutgers University - Division of Life Sciences",
   "instances": [
     {
       "name": "WSSP",
       "path": "/wssp",
-      "description": "Waksman Student Scholars Program - Main production instance"
+      "description": "WSSP - Waksman Student Scholars Program"
     },
     {
       "name": "WISE",
       "path": "/wise",
-      "description": "WISE Program instance"
+      "description": "WISE - Waksman Institute Summer Experience"
     },
     {
-      "name": "ITR",
+      "name": "ItR",
       "path": "/itr",
-      "description": "Increasing the Research Capacity instance"
-    },
-    {
-      "name": "Development",
-      "path": "/dev",
-      "description": "Development and testing instance"
+      "description": "694:315/214 - Introduction to Research"
     },
     {
       "name": "Extra",
       "path": "/extra",
-      "description": "Additional instance"
+      "description": "In case we need it"
     }
   ]
 }
