@@ -1,0 +1,32 @@
+{
+  "title": "DNA Sequence Analysis Platform",
+  "subtitle": "Select an instance to access the platform",
+  "footer": "Rutgers University - Division of Life Sciences",
+  "instances": [
+    {
+      "name": "WSSP",
+      "path": "/wssp",
+      "description": "Waksman Student Scholars Program - Main production instance"
+    },
+    {
+      "name": "WISE",
+      "path": "/wise",
+      "description": "WISE Program instance"
+    },
+    {
+      "name": "ITR",
+      "path": "/itr",
+      "description": "Increasing the Research Capacity instance"
+    },
+    {
+      "name": "Development",
+      "path": "/dev",
+      "description": "Development and testing instance"
+    },
+    {
+      "name": "Extra",
+      "path": "/extra",
+      "description": "Additional instance"
+    }
+  ]
+}

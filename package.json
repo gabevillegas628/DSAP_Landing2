@@ -1,0 +1,12 @@
+{
+  "name": "dsap-landing",
+  "version": "1.0.0",
+  "description": "Landing page for DSAP instances",
+  "main": "landing-server.js",
+  "scripts": {
+    "start": "node landing-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
